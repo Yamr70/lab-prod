@@ -1,0 +1,15 @@
+# Secrets and runtime data
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+*.sql
+*.dump
+*.tar.gz
+*.zip
+backups/
+private/
